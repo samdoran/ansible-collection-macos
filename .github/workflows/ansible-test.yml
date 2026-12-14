@@ -75,7 +75,7 @@ jobs:
           - stable-2.22
           - devel
 
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       # Run sanity tests inside a Docker container.
       # The docker container has all the pinned dependencies that are
@@ -93,7 +93,7 @@ jobs:
   # https://docs.ansible.com/ansible/latest/dev_guide/testing_units.html
 
   units:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     name: Units (Ⓐ${{ matrix.ansible }})
     strategy:
       # As soon as the first unit test fails, cancel the others to free up the CI queue
